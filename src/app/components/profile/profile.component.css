@@ -1,0 +1,347 @@
+/* تنسيقات صفحة الملف الشخصي - هادئة ومريحة للعين */
+.profile-container {
+  min-height: 100vh;
+  padding: 2rem 1rem;
+  direction: rtl;
+  background: linear-gradient(to bottom, #F9FAFB, #E0F2FE);
+  font-family: 'Tajawal', system-ui, sans-serif;
+}
+
+.profile-card {
+  max-width: 1024px;
+  margin: 0 auto;
+  background: #FFFFFF;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid #E5E7EB;
+  overflow: hidden;
+}
+
+.profile-header {
+  background: linear-gradient(to left, #0EA5E9, #0284C7);
+  padding: 3rem 2rem;
+  text-align: center;
+  color: white;
+}
+
+.profile-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin: 0 0 0.5rem;
+}
+
+.profile-header p {
+  font-size: 1.125rem;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.profile-content {
+  padding: 3rem 2rem;
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  padding: 4rem 0;
+}
+
+.spinner {
+  width: 4rem;
+  height: 4rem;
+  border: 4px solid #E0F2FE;
+  border-top: 4px solid #0EA5E9;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.profile-avatar-wrapper {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.avatar-container {
+  position: relative;
+  width: 10rem;
+  height: 10rem;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 1.5rem;
+  border: 6px solid #E0F2FE;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.profile-avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-camera-btn {
+  position: absolute;
+  bottom: 0.5rem;
+  right: 0.5rem;
+  background: #0284C7;
+  color: white;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.profile-camera-btn:hover {
+  background: #0369A1;
+  transform: scale(1.1);
+}
+
+.profile-name {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin: 0 0 0.5rem;
+}
+
+.profile-role {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0EA5E9;
+  margin: 0.5rem 0;
+}
+
+.profile-email {
+  font-size: 1.125rem;
+  color: #6B7280;
+  margin: 0.5rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.profile-info-card {
+  background: #F8FAFC;
+  border-radius: 1.25rem;
+  padding: 2rem;
+  border: 1px solid #E0F2FE;
+}
+
+.profile-info-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1F2937;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.profile-form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .profile-form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .col-span-full {
+    grid-column: span 2;
+  }
+}
+
+.profile-label {
+  display: block;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.profile-input {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid #D1D5DB;
+  background: white;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.profile-input:focus {
+  outline: none;
+  border-color: #0EA5E9;
+  box-shadow: 0 0 0 3px #E0F2FE;
+}
+
+.profile-input:disabled {
+  background: #F3F4F6;
+  color: #9CA3AF;
+  cursor: not-allowed;
+}
+
+.profile-textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.profile-actions {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.editing-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 500px;
+}
+
+@media (min-width: 640px) {
+  .editing-buttons {
+    flex-direction: row;
+  }
+}
+
+.profile-btn {
+  padding: 0.875rem 2rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+  min-width: 220px;
+  cursor: pointer;
+  border: none;
+}
+
+.profile-btn:hover {
+  transform: translateY(-2px);
+}
+
+.profile-btn-edit {
+  background: #E0F2FE;
+  color: #0EA5E9;
+}
+
+.profile-btn-edit:hover {
+  background: #B2DDFA;
+}
+
+.profile-btn-save {
+  background: #D1E7DD;
+  color: #16A34A;
+}
+
+.profile-btn-save:hover {
+  background: #A7F3D0;
+}
+
+.profile-btn-save:disabled {
+  background: #F3F4F6;
+  color: #9CA3AF;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.profile-btn-cancel {
+  background: #F3F4F6;
+  color: #6B7280;
+}
+
+.profile-btn-cancel:hover {
+  background: #E5E7EB;
+}
+
+.saving-text {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.spinner-small {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid #FFFFFF;
+  border-top: 2px solid transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.profile-toast {
+  position: fixed;
+  top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  padding: 1rem 2rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 1.125rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  animation: toastFadeIn 0.4s ease, toastFadeOut 0.4s ease 3s forwards;
+  min-width: 280px;
+  text-align: center;
+}
+
+.profile-toast-success {
+  background: #D1E7DD;
+  color: #16A34A;
+}
+
+.profile-toast-error {
+  background: #FEE2E2;
+  color: #DC2626;
+}
+
+@media (max-width: 640px) {
+  .profile-toast {
+    top: 80px;
+    left: 1rem;
+    right: 1rem;
+    transform: none;
+    font-size: 1rem;
+    padding: 1rem;
+  }
+}
+
+@keyframes toastFadeIn {
+  from { opacity: 0; transform: translateX(-50%) translateY(-20px); }
+  to { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+@keyframes toastFadeOut {
+  to { opacity: 0; transform: translateX(-50%) translateY(-20px); }
+}
+
+/* تحسينات عامة */
+.col-span-full {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 640px) {
+  .profile-container { padding: 1rem; }
+  .profile-header { padding: 2rem 1rem; }
+  .profile-header h1 { font-size: 2rem; }
+  .profile-content { padding: 2rem 1rem; }
+  .avatar-container { width: 8rem; height: 8rem; }
+  .profile-name { font-size: 1.75rem; }
+}
